@@ -41,7 +41,7 @@ git clone https://github.com/steamtricks/steamtricks-data.git
 # in ~/.local/share/steamtricks/steamtricksrc
 ```
 
-Verifying a game after making a change to one of it's files is the easiest way to trigger `steamtricks` to apply fixes and thus test changes.
+Verifying a game after making a change to one of it's files is the easiest way to trigger `steamtricks` to apply fixes and thus test changes. Keep in mind that if none of the files were changed steam will not re-aquire them and thus will not trigger an app update for which steamtricks is listening.
 
 To find the location of game files:
 - right click on game in Steam -> Properties
