@@ -13,7 +13,7 @@ git clone https://github.com/steamtricks/steamtricks-data.git
 ln -s ../steamtricks-data/data steamtricks/data
 cd steamtricks
 # run via
-./src/steamtricks
+./src/steamtricks --watch
 ```
 
 Already using a distro package and just want to work on game fixes?
