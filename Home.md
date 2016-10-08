@@ -117,3 +117,13 @@ A good place to start when looking for fixes to implement is the [archlinux wiki
 - patch distro steam package with [dist/patch/steam-invoke_steamtricks.patch](https://github.com/steamtricks/steamtricks/blob/master/dist/patch/steam-invoke_steamtricks.patch) which starts `steamtricks` when `steam` starts
 
 For an example see [OBS home:boombatower:steamtricks](https://build.opensuse.org/project/show/home:boombatower:steamtricks).
+
+To install from this repo on openSUSE:
+
+```bash
+zypper addrepo -p 95 http://download.opensuse.org/repositories/home:boombatower:steamtricks/openSUSE_Tumbleweed/ steamtricks
+zypper refresh
+zypper dup --from steamtricks
+```
+
+Replace last part with normal openSUSE versions (see OBS link if unsure).
