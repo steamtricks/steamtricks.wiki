@@ -3,6 +3,11 @@
 - [steamtricks/steamtricks-data](/steamtricks/steamtricks-data/issues): issues related to specific games fixes
 - [steamtricks/steamtricks](/steamtricks/steamtricks/issues): general issues
 
+To run steam without steamtricks, close steam and then run:
+```bash
+NO_STEAMTRICKS=1 steam
+```
+
 ### Development
 
 Full development:
