@@ -1,3 +1,9 @@
+### Support
+
+- IRC [#steamtricks on freenode.net](irc://#steamtricks@freenode.net)
+- [steamtricks Discord](https://discord.gg/xAhxMCn)
+- Github issues see below
+
 ### Reporting issues
 
 - [steamtricks/steamtricks-data](/steamtricks/steamtricks-data/issues): issues related to specific games fixes
