@@ -8,6 +8,12 @@ To run steam without steamtricks, close steam and then run:
 NO_STEAMTRICKS=1 steam
 ```
 
+Managing steamtricksd.service:
+- `systemctl --user start steamtricksd`
+- `systemctl --user stop steamtricksd`
+- `systemctl --user restart steamtricksd`
+- `journalctl -f --user-unit steamtricksd`: watch log (remove -f to view history)
+
 ### Development
 
 Full development:
