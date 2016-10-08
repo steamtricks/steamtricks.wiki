@@ -108,6 +108,8 @@ If it becomes apparent that further structures (like arguments (ex. $buildid) to
 
 Any changes that a distro specific should be handled by checking the actual feature that is the issue. Preferably check a library version or config setting that way the change will apply to other distros with same change or stop once a distro changes that item or updates lib. Such changes should be handled with conditionals in patches applied to bash scripts as well as 00-pre and 99-post.
 
+A good place to start when looking for fixes to implement is the [archlinux wiki on Steam Game specific troubleshooting](https://wiki.archlinux.org/index.php/Steam/Game-specific_troubleshooting)
+
 
 ### Packaging
 
