@@ -1,6 +1,6 @@
 ### Support
 
-- IRC [#steamtricks on freenode.net](irc://#steamtricks@freenode.net)
+- IRC [#steamtricks on freenode.net](irc://irc.freenode.net/steamtricks)
 - [steamtricks Discord](https://discord.gg/xAhxMCn)
 - Github issues see below
 
