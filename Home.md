@@ -135,7 +135,7 @@ A good place to start when looking for fixes to implement is the [archlinux wiki
 
 For an example see [OBS home:boombatower:steamtricks](https://build.opensuse.org/project/show/home:boombatower:steamtricks).
 
-To install from this repo on openSUSE:
+To install from this repo on openSUSE which contains development builds:
 
 ```bash
 zypper addrepo -p 95 http://download.opensuse.org/repositories/home:boombatower:steamtricks/openSUSE_Tumbleweed/ steamtricks
